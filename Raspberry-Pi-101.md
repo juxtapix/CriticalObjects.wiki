@@ -67,7 +67,8 @@ https://learnpythonthehardway.org/book/
 [aplay](https://linux.die.net/man/1/aplay)  
 [sox](http://sox.sourceforge.net/)  
 
-
+Tip of the Week:
+--------------------------------------------------------------------------------
 ### Tech Tip  
  **Executable scripts**  
  Have you ever wonder how to make your scripts on the terminal executable?  
