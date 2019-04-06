@@ -37,7 +37,8 @@ while True:
 
 ---
  
-### Tech Resources
+Tech Resources
+--------------------------------------------------------------------------------
 
 **Raspberry Pi**  
 [Setting Up A Raspberry Pi by Tom](https://itp.nyu.edu/networks/tutorials/setting-up-a-raspberry-pi/)  
