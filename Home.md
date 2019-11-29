@@ -19,21 +19,21 @@ This is a production heavy four-credit course, where students will learn about n
 ### #1: Introduction to Critical Objects (01/28/19)
 - Goals and Requirements
 - Introduction to Critical Objects
-- Assignment
+- [Assignment](https://github.com/juxtapix/CriticalObjects/wiki/01.-Critical-Objects#assignment)
 
 ### #2: Disobedient Electronics (02/04/19)
 - Disobedient Electronics
 - Workshop: Intro to ESP32
-- Assignment
+- [Assignment](https://github.com/juxtapix/CriticalObjects/wiki/02.-Disobedient-Electronics#assignment)
 
 ### #3: A Different Type of Design (02/11/19)
 - Design Principals
 - Anti Design / Radical Design / Critical Design
-- Assignment
+- [Assignment](https://github.com/juxtapix/CriticalObjects/wiki/03.-A-Different-Type-of-Design#assignment)
 
 ### #4: From Props To Prototypes (02/25/19)
 - Design Fiction x Critical Making
-- Workshop: In class design exercise (Prototyping)
+- Workshop: In-class design exercise (Prototyping)
 
 ### #5: ~~Disobedient Objects / Design and Activism (03/04/19)~~
 - (CLASS CANCELLED)
