@@ -37,6 +37,7 @@ This is a production heavy four-credit course, where students will learn about n
 
 ### #5: ~~Disobedient Objects / Design and Activism (03/04/19)~~
 - (CLASS CANCELLED)
+- [Assigment (Midterm)](https://github.com/juxtapix/CriticalObjects/wiki/05.-Disobedient-Objects#assignment---midterm)
 
 ### #6: Appropriating Technology (03/11/19)
 - Hacking
