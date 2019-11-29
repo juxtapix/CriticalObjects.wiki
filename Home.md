@@ -35,7 +35,7 @@ This is a production heavy four-credit course, where students will learn about n
 - Design Fiction x Critical Making
 - Workshop: In class design exercise (Prototyping)
 
-### #5: Disobedient Objects / Design and Activism (03/04/19)
+### #5: ~~Disobedient Objects / Design and Activism (03/04/19)~~
 - (CLASS CANCELLED)
 
 ### #6: Appropriating Technology (03/11/19)
