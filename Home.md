@@ -81,7 +81,7 @@ This is a production heavy four-credit course, where students will learn about n
 
 ### #14: Finals (05/13/19)
 - Finals Presentations and Critique
-- Guest Critics: Mimi Onuoha and Xuedi Chen
+- Guest Critics: [Mimi Onuoha](http://mimionuoha.com/) and [Xuedi Chen](http://xc-xd.com/x-pose)
 
 ## Requirements
 
