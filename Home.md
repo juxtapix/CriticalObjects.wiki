@@ -19,17 +19,15 @@ This is a production heavy four-credit course, where students will learn about n
 ### #1: Introduction to Critical Objects (01/28/19)
 - Goals and Requirements
 - Introduction to Critical Objects
-- [Assignment](https://github.com/juxtapix/CriticalObjects/wiki/01.-Critical-Objects#assignment)
+- Ideation Workshop
 
 ### #2: Disobedient Electronics (02/04/19)
 - Disobedient Electronics
 - Workshop: Intro to ESP32
-- [Assignment](https://github.com/juxtapix/CriticalObjects/wiki/02.-Disobedient-Electronics#assignment)
 
 ### #3: A Different Type of Design (02/11/19)
 - Design Principals
 - Anti Design / Radical Design / Critical Design
-- [Assignment](https://github.com/juxtapix/CriticalObjects/wiki/03.-A-Different-Type-of-Design#assignment)
 
 ### #4: From Props To Prototypes (02/25/19)
 - Design Fiction x Critical Making
@@ -37,7 +35,6 @@ This is a production heavy four-credit course, where students will learn about n
 
 ### #5: ~~Disobedient Objects / Design and Activism (03/04/19)~~
 - (CLASS CANCELLED)
-- [Assigment (Midterm)](https://github.com/juxtapix/CriticalObjects/wiki/05.-Disobedient-Objects#assignment---midterm)
 
 ### #6: Appropriating Technology (03/11/19)
 - Hacking
@@ -50,7 +47,6 @@ This is a production heavy four-credit course, where students will learn about n
 
 ### #8: Midterms (04/01/19)
 - Midterms Presentations
-- [Assignment (Body Politics)](https://github.com/juxtapix/CriticalObjects/wiki/08.-Midterms#assignment---body-politcs)
 
 ### Make-Up Class: Raspberry Pi 101 (04/06/19)
 - Workshop: Intro to Raspberry Pi
@@ -64,7 +60,6 @@ This is a production heavy four-credit course, where students will learn about n
 - Disobedient Objects
 - Design for protest
 - Discussion
-- [Assignment (Final)](https://github.com/juxtapix/CriticalObjects/wiki/10.-Disobedient-Objects#final-assignment)
 
 ### #11: Raspberry Pi 202 (04/22/19)
 - Assignment Presentations (Body Politics)
@@ -94,7 +89,7 @@ Class Participation: ***40%***
 Assignments: ***30%***  
 Final Project: ***30%***  
 More than one unexcused absence will result in a failing grade. Arriving to two classes more than 15 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class.
-Assigments should be posted online 24h before the class.
+Assignments should be posted online 24h before the class.
 
 Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-policies/pass-fail) which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
