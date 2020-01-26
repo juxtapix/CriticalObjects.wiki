@@ -1,8 +1,8 @@
 # Critical Objects
 
 Pedro Oliveira  
-pedro.itp@nyu.edu  
-NYU ITP, Spring 2019  
+pedro.itp(at)nyu.edu  
+NYU ITP, Spring 2020  
 MON 3:20-5:50pm
 
 ## Overview
