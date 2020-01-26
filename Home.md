@@ -18,7 +18,7 @@ This is a production heavy four-credit course, where students will learn about n
 ### #1: Introduction to Critical Objects (01/27/20)
 - Goals and Requirements
 - Introduction to Critical Objects
-- Assignment 1 Due: 02/10/20 **Class 3**
+- [Assignment 1](https://github.com/juxtapix/CriticalObjects/wiki/01.-Critical-Objects#assignment) _Due: 02/10/20 Class 3_
 
 ### #2: Disobedient Electronics (02/03/20)
 - Disobedient Electronics
@@ -28,7 +28,7 @@ This is a production heavy four-credit course, where students will learn about n
 - Present Assignment 1
 - Design Principals
 - Anti Design / Radical Design / Critical Design
-- Assignment 2 Due: 02/24/20 **Class 4**
+- Assignment 2 _Due: 02/24/20 Class 4_
 
 ###  President's Day, No Class (02/17/20)
 
@@ -37,7 +37,7 @@ This is a production heavy four-credit course, where students will learn about n
 - Disobedient Objects
 - Design for protest
 - Discussion
-- Midterms Due: 03/23/20 **Class 7**
+- Midterms _Due: 03/23/20 Class 7_
 
 ### #5: From Props To Prototypes (03/02/20)
 - Design Fiction x Critical Making
@@ -56,7 +56,7 @@ This is a production heavy four-credit course, where students will learn about n
 ### #8: Aesthetics, Prosthetics and Politics (03/30/20)
 - Critical Objects and Body Politics
 - Discussion
-- Assignment 3 Due: 04/13/20 **Class 10**
+- Assignment 3 _Due: 04/13/20 Class 10_
 
 ### #9: Appropriating Technology (04/06/20)
 - Hacking
@@ -68,7 +68,7 @@ This is a production heavy four-credit course, where students will learn about n
 ### #10: Meaningful and Uncomfortable Interactions (04/13/20)
 - Present Assignment 3
 - Designing meaningful and Uncomfortable Interactions
-- Finals Due: 05/11/20 **Class 14**
+- Finals _Due: 05/11/20 Class 14_
 
 
 ### #11: Raspberry Pi Workshop (04/20/20)
