@@ -104,9 +104,9 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 
 
 **Conduct**  
-This class meets every Monday from 3:20pm to 5:50pm.
-Please be punctual and respectful. Assignment due dates are hard deadlines.
-Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
+This class meets every Monday from 3:20pm to 5:50pm - Please be punctual and respectful.   
+Assignment due dates are hard deadlines. Laptops must be closed while fellow classmates are presenting work.   
+The nature of this class allows for politically charged and socially engaged topics that might challenge your own beliefs - Please be respectful and generous with each other.
 
 ## Statement of Academic Integrity
 
