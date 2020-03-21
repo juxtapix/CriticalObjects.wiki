@@ -38,7 +38,7 @@ This is a production heavy four-credit course, where students will learn about n
 - Disobedient Objects
 - Design for protest
 - Discussion
-- Midterms _Due: 03/30/20 Class 8_
+- [Midterms](https://github.com/juxtapix/CriticalObjects/wiki/04.-Disobedient-Objects#assignment---midterm) _Due: 03/30/20 Class 8_
 
 ### #5: From Props To Prototypes (03/02/20)
 - Design Fiction x Critical Making
