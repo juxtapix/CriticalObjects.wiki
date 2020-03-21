@@ -13,6 +13,8 @@ In this 14 week class, students will combine technology, design, and critical th
 
 This is a production heavy four-credit course, where students will learn about new-media critical theory, design and electronics.
 
+:warning: **NOTE: This Syllabus was updated for remote instruction**
+
 
 ## Syllabus
 ### #1: Introduction to Critical Objects (01/27/20)
@@ -46,35 +48,34 @@ This is a production heavy four-credit course, where students will learn about n
 ### #6: Pin-UP / Work Session (03/09/20)
 - Midterms Pin-UP / Work Session
 
+---
+
 ###  SPRING BREAK (03/16/20)
 
+---
 
-### #7: Midterms (03/23/20)
-- Midterms Presentations
+# Remote Classes
 
-
-### #8: Aesthetics, Prosthetics and Politics (03/30/20)
-- Critical Objects and Body Politics
-- Discussion
-- Assignment 3 _Due: 04/13/20 Class 10_
-
-### #9: Appropriating Technology (04/06/20)
+### #7: Appropriating Technology (03/23/20)
 - Hacking
 - Technological Disobedience
 - Appropriating Technology
 - Discussion
 
+### #8: Midterms (03/30/20)
+- Midterms Presentations
 
-### #10: Meaningful and Uncomfortable Interactions (04/13/20)
-- Present Assignment 3
+### #9: Aesthetics, Prosthetics and Politics (04/06/20)
+- Critical Objects and Body Politics
+- Discussion
+- [Final Assignment]()
+
+### #10: Guest Speaker (04/13/20)
+- Guest Speaker
+- Body Politics Discussion
+
+### #11: Meaningful and Uncomfortable Interactions (04/20/20)
 - Designing meaningful and Uncomfortable Interactions
-- Finals _Due: 05/11/20 Class 14_
-
-
-### #11: Raspberry Pi Workshop (04/20/20)
-- "Is a pi the best solution for my Critical Object?"
-- Workshop: Raspberry Pi
-
 
 ### #12: Pin-UP (04/27/20)
 - Finals Pin-UP Session
