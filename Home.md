@@ -70,7 +70,7 @@ This is a production heavy four-credit course, where students will learn about n
 - [Final Assignment]()
 
 ### #10: Guest Speaker (04/13/20)
-- Guest Speaker: **Ani Liu**
+- Guest Speaker: [Ani Liu](https://ani-liu.com/)
 - Body Politics Discussion
 
 ### #11: Meaningful and Uncomfortable Interactions (04/20/20)
