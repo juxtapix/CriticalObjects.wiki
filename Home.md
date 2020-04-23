@@ -67,7 +67,7 @@ This is a production heavy four-credit course, where students will learn about n
 ### #9: Aesthetics, Prosthetics and Politics (04/06/20)
 - Critical Objects and Body Politics
 - Discussion
-- [Final Assignment]()
+- [Final Assignment](https://github.com/juxtapix/CriticalObjects/wiki/09.-Aesthetics,-Prosthetics-and-Politics#final)
 
 ### #10: Guest Speaker (04/13/20)
 - Guest Speaker: [Ani Liu](https://ani-liu.com/)
