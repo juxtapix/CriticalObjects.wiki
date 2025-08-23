@@ -38,7 +38,7 @@ This is a production heavy four-credit course, where students will learn about n
 - Intro to prototyping / model-making
 - Workshop: In-class design exercise (Prototyping)
 
-### #6: Disobedient Objects / Design and Activism (00/00/00)
+### #6: Disobedient Objects (00/00/00)
 - Disobedient Objects
 - Design for protest
 - Discussion
