@@ -18,7 +18,7 @@ This is a production heavy four-credit course, where students will learn about n
 ### #1: Introduction to Critical Objects (09/04/25)
 - Goals and Requirements
 - Introduction to Critical Objects
-- Assignment 1: Disobedient Electronics
+- Assignment 1: Disobedient Electronics, Due Week 4
 
 ### #2: Disobedient Electronics (09/11/25)
 - Disobedient Electronics
