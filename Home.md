@@ -3,6 +3,7 @@
 Pedro Oliveira  
 pedro . itp (at) nyu . edu  
 NYU ITP, Fall 2025  
+**Thu 3:20PM - 5:50PM**  
 
 ## Overview
 
@@ -14,65 +15,71 @@ This is a production heavy four-credit course, where students will learn about n
 
 
 ## Syllabus
-### #1: Introduction to Critical Objects (00/00/00)
+### #1: Introduction to Critical Objects (09/04/25)
 - Goals and Requirements
 - Introduction to Critical Objects
 - Assignment 1: Disobedient Electronics
 
-### #2: Disobedient Electronics (00/00/00)
+### #2: Disobedient Electronics (09/11/25)
 - Disobedient Electronics
 - Workshop: Intro to ESP32
 - Mini Assignment
 
-### #3: From Props To Prototypes (00/00/00)
+### #3: From Props To Prototypes (09/18/25)
 - Design Fiction
 - Workshop: In-class design exercise (Ideation)
 
-### #4: Pin-up (00/00/00)
+### #4: Pin-up (09/25/25)
 - Pinup: Disobedient Electronics
 - Assignment 2: Humor, Due Week 7
 
-### #5: A Different Type of Design (00/00/00)
+### #5: A Different Type of Design (10/02/25)
 - Design Principals
 - Anti Design / Radical Design / Critical Design
 - Intro to prototyping / model-making
 - Workshop: In-class design exercise (Prototyping)
 
-### #6: Disobedient Objects (00/00/00)
+### #6: Disobedient Objects (10/09/25)
 - Disobedient Objects
 - Design for protest
 - Discussion
 
-### #7: Critique (00/00/00)
+### #7: Critique (10/16/25)
 - Presentation: Humor
 - Assignment 3: Critical Object, Due Week 11
 
 
-### #8: Appropriating Technology (00/00/00)
+### #8: Appropriating Technology (10/23/25)
 - Appropriating Technology
 - Technological Disobedience
 - Workshop: Gambiarra
 
-### #9: Art Direction 101 (00/00/00)
+### #9: Art Direction 101 (10/30/25)
 -  Semiotics
 -  Image-Making
 -  CMF
 
-### #10: Details (00/00/00)
+### #10: Details (11/06/25)
 -  "The devil is in the details"
 
-### #11: Critique (00/00/00)
+### #11: Critique (11/13/25)
 - Presentation and Critique: Critical Object
 - Assignment 4: Body Politics, Due Week 14
 
-### #12: Aesthetics, Prosthetics and Politics (00/00/00)
+### #12: Aesthetics, Prosthetics and Politics (11/20/25)
 - Critical Objects and Body Politics
 - Discussion
 
-### #13: Meaningful and Uncomfortable Interactions (00/00/00)
+<br>
+   
+:warning:  **Thanksgiving Holiday - No class (11/27/25)** <br>
+
+<br> 
+
+### #13: Meaningful and Uncomfortable Interactions (12/04/25)
 - Designing meaningful and Uncomfortable Interactions
 
-### #14: Pin-up (00/00/00)
+### #14: Pin-up (12/11/25)
 - Pin-up and discussion: Body Politics
 
 ## Requirements & Agreements
