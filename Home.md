@@ -103,7 +103,7 @@ Assignment due dates are hard deadlines. Laptops must be closed while fellow cla
 The nature of this class allows for politically charged and socially engaged topics that might challenge your own beliefs - Please be respectful and generous with each other.
 
 **PARTICIPATION**  
-This class will be highly participatory. You are expected to contribute to discussions, give feedback to your peers, and otherwise fully participate in class.
+This class will be highly participatory. You are expected to do the readings, contribute to discussions, give feedback to your peers, and otherwise fully participate in class.
 
 **TEACHING STYLE**  
 Classes will be a mixture of in-person synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
