@@ -1,4 +1,5 @@
 ## [Syllabus](Home)
 ## [Class 01](01.-Critical-Objects)
+## [Class 02](02.-Disobedient-Electronics)
 ## [Blogs](Blogs)
 ## [Friday Workshops](Friday-Workshops)
