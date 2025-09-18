@@ -1,5 +1,6 @@
 ## [Syllabus](Home)
 ## [Class 01](01.-Critical-Objects)
 ## [Class 02](02.-Disobedient-Electronics)
+## [Class 03](03.-From-Props-to-Prototypes)
 ## [Blogs](Blogs)
 ## [Friday Workshops](Friday-Workshops)
