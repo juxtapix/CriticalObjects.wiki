@@ -2,5 +2,6 @@
 ## [Class 01](01.-Critical-Objects)
 ## [Class 02](02.-Disobedient-Electronics)
 ## [Class 03](03.-From-Props-to-Prototypes)
+## [Class 04](04. PinUp)
 ## [Blogs](Blogs)
 ## [Friday Workshops](Friday-Workshops)
