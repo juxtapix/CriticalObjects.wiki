@@ -5,3 +5,4 @@
 ## [Class 04](04.-PinUp)
 ## [Blogs](Blogs)
 ## [Friday Workshops](Friday-Workshops)
+## [Resources](Resources)
