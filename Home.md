@@ -34,21 +34,17 @@ This is a production heavy four-credit course, where students will learn about n
 - Pinup: Disobedient Electronics
 - Assignment 2: Humor, Due Week 7
 
-### #5: A Different Type of Design (10/02/25)
+### #5: Prototyping (10/02/25)
+- How to Prototype
+- In-Class Workshop: Prototyping
+
+### #6: A Different Type of Design (10/02/25)
 - Design Principals
 - Anti Design / Radical Design / Critical Design
-- Intro to prototyping / model-making
-- Workshop: In-class design exercise (Prototyping)
-
-### #6: Disobedient Objects (10/09/25)
-- Disobedient Objects
-- Design for protest
-- Discussion
 
 ### #7: Critique (10/16/25)
 - Presentation: Humor
 - Assignment 3: Critical Object, Due Week 11
-
 
 ### #8: Appropriating Technology (10/23/25)
 - Appropriating Technology
@@ -60,8 +56,10 @@ This is a production heavy four-credit course, where students will learn about n
 -  Image-Making
 -  CMF
 
-### #10: Details (11/06/25)
--  "The devil is in the details"
+### #10: Disobedient Objects (11/06/25)
+- Disobedient Objects
+- Design for protest
+- Discussion
 
 ### #11: Critique (11/13/25)
 - Presentation and Critique: Critical Object
