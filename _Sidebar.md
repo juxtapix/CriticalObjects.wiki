@@ -4,5 +4,5 @@
 ## [Class 03](03.-From-Props-to-Prototypes)
 ## [Class 04](04.-PinUp)
 ## [Blogs](Blogs)
-## [Friday Workshops](Friday-Workshops)
 ## [Resources](Resources)
+## [Friday Workshops](Friday-Workshops)
