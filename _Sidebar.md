@@ -3,6 +3,7 @@
 ## [Class 02](02.-Disobedient-Electronics)
 ## [Class 03](03.-From-Props-to-Prototypes)
 ## [Class 04](04.-PinUp)
+## [Class 05](05.-Prototyping)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
