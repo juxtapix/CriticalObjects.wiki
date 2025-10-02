@@ -37,7 +37,7 @@ How to make a cardboard prototype:
 https://www.youtube.com/watch?v=k_9Q-KDSb9o
 
 Cardboard Modeling:   
-[http://cardboardmodeling.com/](https://web.archive.org/web/20180804234742/http://cardboardmodeling.com/)
+[http://cardboardmodeling.com/](https://web.archive.org/web/20160325234716/http://cardboardmodeling.com/)
 
 Cardboard techniques:   
 [https://www.judepullen.com/designmodelling/card-techniques/](https://web.archive.org/web/20200423070818/https://www.judepullen.com/designmodelling/card-techniques/)
