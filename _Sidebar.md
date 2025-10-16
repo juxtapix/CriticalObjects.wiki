@@ -5,6 +5,7 @@
 ## [Class 04](04.-PinUp)
 ## [Class 05](05.-Prototyping)
 ## [Class 06](06.-A-Different-Type-of-Design)
+## [Class 07](07.-Critique)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
