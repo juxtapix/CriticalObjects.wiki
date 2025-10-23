@@ -6,6 +6,7 @@
 ## [Class 05](05.-Prototyping)
 ## [Class 06](06.-A-Different-Type-of-Design)
 ## [Class 07](07.-Critique)
+## [Class 08](08.-Technological-Disobedience)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
