@@ -7,6 +7,7 @@
 ## [Class 06](06.-A-Different-Type-of-Design)
 ## [Class 07](07.-Critique)
 ## [Class 08](08.-Technological-Disobedience)
+## [Class 09](09.-Art-Direction)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
