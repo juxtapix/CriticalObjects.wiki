@@ -8,7 +8,7 @@
 ## [Class 07](07.-Critique)
 ## [Class 08](08.-Technological-Disobedience)
 ## [Class 09](09.-Art-Direction)
-## [Class 10](10. Disobedient Objects)
+## [Class 10](10.-Disobedient Objects)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
