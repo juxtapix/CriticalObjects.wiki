@@ -10,6 +10,7 @@
 ## [Class 09](09.-Art-Direction)
 ## [Class 10](10.-Disobedient-Objects)
 ## [Class 11](11.-Critique)
+## [Class 12](12.-Body Politics)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
