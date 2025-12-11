@@ -12,6 +12,7 @@
 ## [Class 11](11.-Critique)
 ## [Class 12](12.-Aesthetics,-Prosthetics-and-Politics)
 ## [Class 13](13.-Meaningful-and-Uncomfortable-Interactions)
+## [Class 14](14.-Critique)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
